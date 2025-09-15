@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+    --font-poppins: "Poppins", sans-serif;
+}
+
+body {
+    @apply bg-white text-slate-800 text-sm font-poppins antialiased;
+}
+
+button {
+    @apply cursor-pointer;
+}
+
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+   
+  }
+  100% {
+    opacity: 1;
+
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 1.5s ease-in forwards;
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+.animate-left {
+  animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.animate-right {
+  animation: slideInRight 0.8s ease-out forwards;
+}
+
+.animate-down {
+  animation: slideInDown 0.8s ease-out forwards;
+}
+
+.animate-up {
+  animation: slideInUp 0.8s ease-out forwards;
+}
+
